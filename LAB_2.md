@@ -1,5 +1,5 @@
 # Sprawozdanie 
-Pakiet **anro2** zawiera w sobie model manipulatora zadany w pracy domowej.
+Pakiet **anro2** zawiera w sobie model manipulatora zadany w drugim laboratorium.
 
 ## Uruchomienie
 * Aby zobaczyć model statyczny należy uruchomić komendę
