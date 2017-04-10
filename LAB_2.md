@@ -11,6 +11,10 @@ Pakiet **anro2** zawiera w sobie model manipulatora zadany w pracy domowej.
 
 >`$ ./devel/lib/anro2/dhtoURDF`
 
-## Pliki żródłowe
-**urdf/dhtoURDF.cpp**
-Plik ten pobiera parametry manipulatora z linii komend, po czym przekształca je na użyteczne parametry i wypisuje je w terminalu. Zastosowano funkcje wzięte z biblioteki KDL.
+## Komunikacja
+* Statyczny
+![](http://imgur.com/a/Dt4Mo)
+***
+* Dynamiczny
+![](http://imgur.com/a/SsIqj)
+***
