@@ -13,7 +13,7 @@ Pakiet **anro2** zawiera w sobie model manipulatora zadany w pracy domowej.
 
 ## Komunikacja
 * Statyczny
-![](http://imgur.com/a/Dt4Mo)
+![](https://github.com/tlobach/ANRO/blob/master/rosgraph.png)
 ***
 * Dynamiczny
 ![](http://imgur.com/a/SsIqj)
