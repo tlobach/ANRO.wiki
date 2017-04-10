@@ -8,4 +8,5 @@ Pakiet **anro2** zawiera w sobie model manipulatora zadany w pracy domowej.
 >`roslaunch anro2 launch_dynamic.launch`
 * W pakiecie znajduje też się plik konwertujący zadane parametry na parametry xyz i rpy. Aby go uruchomić, należy wpisać w katalogu workspace'a
 >`catkin_make`
->`./devel/lib/anro2/dhtoURDF`<
+
+>`./devel/lib/anro2/dhtoURDF`
