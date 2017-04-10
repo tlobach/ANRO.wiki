@@ -5,7 +5,8 @@ W Tym tworzenie pakietów, nawigacja w systemie plików ROS,zapoznanie się z w�
 
 Tak samo w celach oznakomienia się napisaliśmy i przetestowaliśmy  a Simple Publisher i Subscriber, i a Simple Service i Client. 
 
-* Zadanie 1
+#* Zadanie 1
+
 Zadanie pierwsze polegało na stworzeniu i zbudowaniu pakietu ROS. Co udało nam się dosyć szybko zrobić. Nazwa pakietu -
 ***
  "anro"$ .
