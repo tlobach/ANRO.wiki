@@ -8,8 +8,10 @@ Tak samo w celach oznakomienia się napisaliśmy i przetestowaliśmy  a Simple P
 ## Zadanie 1
 
 * Zadanie pierwsze polegało na stworzeniu i zbudowaniu pakietu ROS. Co udało nam się dosyć szybko zrobić. Nazwa pakietu -
- _"anro" _.
+ "anro" .
 ***
 ## Zadanie 2
 * Dla wykonania zadania drugiego. Stworzyliśmy program do sterowania żólwiem za pomocą klawiszy **'A','W','S','D'**.Napisaliśmy kod w języku C++.
 ***
+## Zdanie 3
+* Stworzyliśmy plik **roslaunch**, który uruchomi węzeł żółwia i węzeł sterowania i dolączyliśmy go do pakietu **anro**.
