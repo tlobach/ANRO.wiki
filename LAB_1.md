@@ -16,5 +16,6 @@ Tak samo w celach oznakomienia się napisaliśmy i przetestowaliśmy  a Simple P
 ## Zdanie 3
 * Stworzyliśmy plik **roslaunch**, który uruchomi węzeł żółwia i węzeł sterowania i dolączyliśmy go do pakietu **anro**.
 ***
-##Podsumowanie
+## Podsumowanie
 Testowanie się powiodło, wyniki były zgodne z oczekiwaniami.
+***
