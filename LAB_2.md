@@ -1,6 +1,5 @@
 # Sprawozdanie 
 Pakiet **anro2** zawiera w sobie model manipulatora zadany w drugim laboratorium.
-
 ## Uruchomienie
 * Aby zobaczyć model statyczny należy uruchomić komendę
 > `$ roslaunch anro2 launch_static.launch`
