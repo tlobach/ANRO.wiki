@@ -13,7 +13,7 @@ Pakiet ```anro3``` zawiera w sobie pliki żródłowe:
 * Po zbudowaniu projektu trzeba wpisać polocenie
 ![](https://github.com/tlobach/ANRO/blob/master/)
 ***
-> `$ source devel/setup.bush`
+> `$ source devel/setup.bash`
 * I uruchomiamy pliki:
 > `$ rosrun anro3 launch_non_kdl.launch`
 
