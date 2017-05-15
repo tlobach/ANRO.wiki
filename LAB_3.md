@@ -11,7 +11,6 @@ Pakiet ```anro3``` zawiera w sobie pliki żródłowe:
 
 > `$ catkin_make` 
 * Po zbudowaniu projektu trzeba wpisać polocenie
-![](https://github.com/tlobach/ANRO/blob/master/)
 ***
 > `$ source devel/setup.bash`
 * I uruchomiamy pliki:
