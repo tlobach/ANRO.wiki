@@ -11,7 +11,6 @@ Pakiet ```anro3``` zawiera w sobie pliki żródłowe:
 
 > `$ catkin_make` 
 * Po zbudowaniu projektu trzeba wpisać polocenie
-***
 > `$ source devel/setup.bash`
 * I uruchomiamy pliki:
 > `$ rosrun anro3 launch_non_kdl.launch`
@@ -19,4 +18,7 @@ Pakiet ```anro3``` zawiera w sobie pliki żródłowe:
 > `$ rosrun anro3 launch_kdl.launch`
 
 > `$ rosrun anro3 launch_all.launch`
+***
 ## Komunikacja
+![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/rosgraph3.png)
+***
