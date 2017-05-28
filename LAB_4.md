@@ -1,3 +1,7 @@
 # Sprawozdanie
-Zadanie polegało na utworzeniu dwóch węzłów ```jinit```-umożliwiającego interpolację ruchu końcówki robota w przestrzeni operacyjnej i ```oinit```-spełniającego analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację.Utworzenie węzłów jcmd oraz ocmd służących do zdalnego zadawania parametrów ruchu.
+Zadanie polegało na utworzeniu dwóch węzłów ```jinit```-umożliwiającego interpolację ruchu końcówki robota w przestrzeni operacyjnej i ```oinit```-spełniającego analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację.Utworzenie węzłów ```jcmd``` oraz ```ocmd``` służących do zdalnego zadawania parametrów ruchu.
 Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
+* **src/jint.cpp** -plik zawierający kod umożliwiający interpolację ruchu końcówki robota w przestrzeni operacyjnej
+* **src/jcmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu
+* **src/oint.cpp** -plik zawierający kod spełniający analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację
+* **src/ocmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu
