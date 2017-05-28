@@ -6,8 +6,8 @@ Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
 * **src/oint.cpp** -plik zawierający kod spełniający analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację.
 * **src/ocmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu.
 ## Uruchomienie
-* Po pierwsze trzeba wejść do folderu ```anro3``` i zbudować projekt
-> `$ cd catkin_ws/src/anro3/`
+* Po pierwsze trzeba wejść do folderu ```anro4``` i zbudować projekt
+> `$ cd catkin_ws/src/anro4/`
 
 > `$ catkin_make` 
 * Po zbudowaniu projektu trzeba wpisać polocenie
@@ -16,3 +16,7 @@ Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
 > `$ roslaunch anro4 jint.launch`
 
 > `$ roslaunch anro4 oint.launch`
+***
+## Komunikacja
+![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/rosgraph3.png)
+***
