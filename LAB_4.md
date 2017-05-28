@@ -5,6 +5,7 @@ Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
 * **src/jcmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu.
 * **src/oint.cpp** -plik zawierający kod spełniający analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację.
 * **src/ocmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu.
+***
 ## Uruchomienie
 * Po pierwsze trzeba wejść do folderu ```anro4``` i zbudować projekt
 > `$ cd catkin_ws/src/anro4/`
@@ -18,5 +19,5 @@ Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
 > `$ roslaunch anro4 oint.launch`
 ***
 ## Komunikacja
-![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/rosgraph3.png)
+
 ***
