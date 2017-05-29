@@ -19,8 +19,8 @@ Pakiet ```anro4``` zawiera w sobie pliki żródłowe:
 > `$ roslaunch anro4 oint.launch`
 ***
 ## Komunikacja
-#Jint
+* **Jint**
 ![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/rosgraph4_lin.png)
-#Oint
+* **Oint**
 ![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/rosgraph4.png)
 ***
