@@ -15,3 +15,4 @@ Pakiet ```anrolab5``` zawiera w sobie pliki żródłowe:
 > `$ roslaunch anrolab5 ikin.launch`
 ***
 ## Komunikacja
+![](https://github.com/tlobach/ANRO/blob/master/anro2/graph/lab5.png)
