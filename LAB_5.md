@@ -1,6 +1,6 @@
 # Sprawozdanie
 Pakiet ```anrolab5``` zawiera w sobie pliki żródłowe:
-* **src/ikin.cpp** -plik zawierający kod umożliwiający zycie zagadnienia odwrotnej kinematyki.
+* **src/ikin.cpp** -plik zawierający kod umożliwiający obliczenie odwrotnego zagadnienia kinematyki na podstawie znanego polozenia koncowki manipulatora.
 * **src/oint.cpp** -plik zawierający kod spełniający analogiczną funkcję wobec układu współrzędnych niezwiązanego z robotem, dodatkowo interpolując jego orientację.
 * **src/ocmd.cpp** -plik zawierający kod  służący do zdalnego zadawania parametrów ruchu.
 ***
